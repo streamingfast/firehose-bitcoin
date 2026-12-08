@@ -10,6 +10,7 @@ for instructions to keep up to date.
 
 * added flag `--getblock-verbosity` (default 2); 3 adds each input's spent output as `Vin.prevout` (requires Bitcoin Core 23.0+ and an unpruned node; older nodes such as Litecoin Core 0.21 answer as if it were 2, so `prevout` and `fee` stay empty)
 * added `Transaction.fee` and `ScriptPubKey.desc`
+* added `firebtc tools compare-blocks-rpc` to compare a Firehose block range with the node's `getblock`, converted as the poller does; with `--getblock-verbosity 3` it also checks each transaction's prevouts against its fee
 
 ### Fixed
 
