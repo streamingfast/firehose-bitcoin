@@ -6,6 +6,15 @@ for instructions to keep up to date.
 
 ## Unreleased
 
+### Added
+
+* added flag `--getblock-verbosity` (default 2); 3 adds each input's spent output as `Vin.prevout` (requires Bitcoin Core 23.0+ and an unpruned node; older nodes such as Litecoin Core 0.21 answer as if it were 2, so `prevout` and `fee` stay empty)
+* added `Transaction.fee` and `ScriptPubKey.desc`
+
+### Fixed
+
+* `Block.mediantime`, `Block.chainwork`, `ScriptPubKey.address`, `Transaction.blockhash` and `Transaction.blocktime` are now populated; they were always empty. Blocks produced before this release keep them empty: replay from genesis for consistent history
+
 ### Security
 
 * Docker image release tags (`develop`, version, `latest`) are now promoted by the image scan gate (`promote-tags`) only after a clean scan, a vulnerable image can no longer ship under them.
