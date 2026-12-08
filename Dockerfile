@@ -1,6 +1,6 @@
 ARG CORE_VERSION=v1.21.2
 
-FROM golang:1.26-alpine as build
+FROM golang:1.27.3-alpine as build
 WORKDIR /app
 
 COPY go.mod go.sum ./
