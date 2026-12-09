@@ -6,6 +6,10 @@ for instructions to keep up to date.
 
 ## Unreleased
 
+### Changed
+
+* Bump the `firehose-core` Go module from `v1.18.0` to `v1.21.2`, matching the `firehose-core` base image, and build with Go 1.27.3 (`firehose-core` now requires Go 1.27; 1.27.3 as in `firehose-core` and `firehose-ethereum`).
+
 ### Added
 
 * added flag `--getblock-verbosity` (default 2); 3 adds each input's spent output as `Vin.prevout` (requires Bitcoin Core 23.0+ and an unpruned node; older nodes such as Litecoin Core 0.21 answer as if it were 2, so `prevout` and `fee` stay empty)
