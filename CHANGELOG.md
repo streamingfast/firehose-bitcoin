@@ -4,17 +4,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html). See [MAINTAINERS.md](./MAINTAINERS.md)
 for instructions to keep up to date.
 
-## Unreleased
-
-### Changed
-
-* Bump the `firehose-core` Go module from `v1.18.0` to `v1.21.2`, matching the `firehose-core` base image, and build with Go 1.27.3 (`firehose-core` now requires Go 1.27; 1.27.3 as in `firehose-core` and `firehose-ethereum`).
+## v1.2.0
 
 ### Added
 
 * added flag `--getblock-verbosity` (default 2); 3 adds each input's spent output as `Vin.prevout` (requires Bitcoin Core 23.0+ and an unpruned node; older nodes such as Litecoin Core 0.21 answer as if it were 2, so `prevout` and `fee` stay empty)
 * added `Transaction.fee` and `ScriptPubKey.desc`
 * added flag `--block-fetch-batch-size` (default 1) to fetch blocks in parallel while catching up; blocks are still emitted in order. The poller opens one RPC client per parallel fetch, since an `rpcclient` in HTTP POST mode sends one request at a time
+
+### Changed
+
+* Bump the `firehose-core` Go module from `v1.18.0` to `v1.23.0`, matching the `firehose-core` base image, and build with Go 1.27.5 (`firehose-core` now requires Go 1.27; 1.27.5 includes the latest CVE fixes).
 
 ### Fixed
 
@@ -23,6 +23,7 @@ for instructions to keep up to date.
 
 ### Security
 
+* Bump `golang.org/x/net` to `v0.64.0` (GO-2026-7051, excessive CPU in IDNA processing) and `golang.org/x/crypto` to `v0.60.0`; `govulncheck` is clean.
 * Docker image release tags (`develop`, version, `latest`) are now promoted by the image scan gate (`promote-tags`) only after a clean scan, a vulnerable image can no longer ship under them.
 
 ## v1.1.2
