@@ -1,4 +1,4 @@
-ARG CORE_VERSION=v1.21.2
+ARG CORE_VERSION=v1.22.1
 
 FROM golang:1.27.5-alpine as build
 WORKDIR /app

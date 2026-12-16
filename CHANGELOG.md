@@ -14,7 +14,7 @@ for instructions to keep up to date.
 
 ### Changed
 
-* Bump the `firehose-core` Go module from `v1.18.0` to `v1.21.2`, matching the `firehose-core` base image, and build with Go 1.27.5 (`firehose-core` now requires Go 1.27; 1.27.5 includes the latest CVE fixes).
+* Bump the `firehose-core` Go module from `v1.18.0` to `v1.22.1`, matching the `firehose-core` base image, and build with Go 1.27.5 (`firehose-core` now requires Go 1.27; 1.27.5 includes the latest CVE fixes).
 
 ### Fixed
 
