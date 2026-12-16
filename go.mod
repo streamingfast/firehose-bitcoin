@@ -5,10 +5,10 @@ go 1.27.5
 require (
 	github.com/btcsuite/btcd v0.23.4
 	github.com/spf13/cobra v1.10.2
-	github.com/streamingfast/bstream v0.0.2-0.20261104202417-6a5b7e4000ed
+	github.com/streamingfast/bstream v0.0.2-0.20261216204625-3b577b7406d8
 	github.com/streamingfast/cli v0.0.4-0.20250815192146-d8a233ec3d0b
-	github.com/streamingfast/firehose-core v1.21.2
-	github.com/streamingfast/logging v1.2.3-0.20260810132752-360563ac68a9
+	github.com/streamingfast/firehose-core v1.23.0
+	github.com/streamingfast/logging v1.2.3-0.20261202181848-2b60449caee0
 	github.com/streamingfast/shutter v1.5.0
 	github.com/test-go/testify v1.1.4
 	go.uber.org/zap v1.28.0
@@ -75,7 +75,7 @@ require (
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/cncf/xds/go v0.0.0-20260202195803-dba9d589def2 // indirect
 	github.com/decred/dcrd/crypto/blake256 v1.1.0 // indirect
-	github.com/decred/dcrd/dcrec/secp256k1/v4 v4.4.0 // indirect
+	github.com/decred/dcrd/dcrec/secp256k1/v4 v4.4.1 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/emmansun/base64 v0.11.0 // indirect
 	github.com/envoyproxy/go-control-plane/envoy v1.39.1-0.20260819172001-e6e3fd93e4be // indirect
@@ -86,7 +86,7 @@ require (
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/go-viper/mapstructure/v2 v2.4.0 // indirect
-	github.com/goccy/go-json v0.10.6 // indirect
+	github.com/goccy/go-json v0.11.2 // indirect
 	github.com/golang-jwt/jwt/v5 v5.3.1 // indirect
 	github.com/golang/groupcache v0.0.0-20241129210726-2c02b8208cf8 // indirect
 	github.com/google/flatbuffers v25.12.19+incompatible // indirect
@@ -131,12 +131,12 @@ require (
 	github.com/spiffe/go-spiffe/v2 v2.8.1 // indirect
 	github.com/streamingfast/dbin v0.9.1-0.20231117225723-59790c798e2c // indirect
 	github.com/streamingfast/derr v0.0.0-20250814163534-bd7407bd89d7 // indirect
-	github.com/streamingfast/dgrpc v0.0.0-20260929191947-99e20897ecc7 // indirect
+	github.com/streamingfast/dgrpc v0.0.0-20261124211742-085339f7ac04 // indirect
 	github.com/streamingfast/dhammer v0.0.0-20230125192823-c34bbd561bd4 // indirect
 	github.com/streamingfast/dmetrics v0.0.0-20260819172634-28069dc8018a // indirect
-	github.com/streamingfast/dstore v0.2.4-0.20261109193326-242abd31842d // indirect
+	github.com/streamingfast/dstore v0.2.4-0.20261113162957-b1a065e7db73 // indirect
 	github.com/streamingfast/opaque v0.0.0-20210811180740-0c01d37ea308 // indirect
-	github.com/streamingfast/pbgo v0.0.6-0.20260716142331-5a68101bc5a6 // indirect
+	github.com/streamingfast/pbgo v0.0.6-0.20261112164158-3dc8cc15e275 // indirect
 	github.com/stretchr/testify v1.12.1 // indirect
 	github.com/subosito/gotenv v1.6.0 // indirect
 	github.com/teris-io/shortid v0.0.0-20171029131806-771a37caa5cf // indirect
