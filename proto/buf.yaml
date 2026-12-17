@@ -7,7 +7,12 @@ build:
 
 lint:
   use:
-    - DEFAULT
+    - STANDARD
+  except:
+    # `script_pubKey` mirrors Bitcoin Core's RPC field and is part of the JSON contract consumers rely on.
+    - FIELD_LOWER_SNAKE_CASE
+    # The `google/protobuf/timestamp.proto` import is unused but removing it changes generated code for no gain.
+    - IMPORT_USED
 
 breaking:
   use:
