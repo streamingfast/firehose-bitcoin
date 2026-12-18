@@ -9,6 +9,14 @@
 
 `firehose-bitcoin` simply contains the bitcoin protobuf native types and the bitcoin poller binary. All services (merger, relayer, firehose, substreams, etc..) are ran via the [`firehose-core`](https://github.com/streamingfast/firehose-core) binary  directly.
 
+## Protobuf on the Buf Schema Registry
+
+The `proto/` directory is published as [`buf.build/streamingfast/firehose-bitcoin`](https://buf.build/streamingfast/firehose-bitcoin).
+
+The `Buf` GitHub workflow lints and checks for breaking changes on pull requests, and pushes
+to the registry on each merge to `develop` (label `develop`) and on each `v*` tag (labels `v*` and `main`).
+To push by hand (needs `buf registry login`): `buf push proto --git-metadata`.
+
 ## Contributing
 
 **Issues and PR in this repo related strictly to the Ethereum on StreamingFast.**
