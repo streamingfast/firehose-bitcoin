@@ -8,6 +8,7 @@ for instructions to keep up to date.
 
 ### Added
 
+* added `firebtc tools compare-blocks-rpc` to compare a Firehose block range with the node's `getblock`, converted as the poller does; with `--getblock-verbosity 3` it also checks each transaction's prevouts against its fee
 * Publish `proto/` to `buf.build/streamingfast/firehose-bitcoin` on the Buf Schema Registry from CI (`Buf` GitHub workflow): lint and breaking-change checks on pull requests, push on each merge to `develop` and each `v*` tag.
 
 ## v1.2.0
